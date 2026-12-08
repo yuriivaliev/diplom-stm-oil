@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "firecrawl": {
+      "url": "https://mcp.firecrawl.dev/fc-YOUR_API_KEY_HERE/v2/mcp"
+    }
+  }
+}
